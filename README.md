@@ -7,7 +7,7 @@ This repository is the ultimate guide for mastering advanced Spark Performance T
 
 | Concept             | YouTube Link                                            | Code                                                     |
 |---------------------|---------------------------------------------------------|----------------------------------------------------------|
-| Spark 30 Concepts           | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/z4Owc8RRApg) | |
+| Spark 30 Concepts           | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/z4Owc8RRApg) | [![Docs](https://img.shields.io/badge/Docs-Notes-lightgrey?style=flat-square&logo=markdown&logoColor=white)](/docs/spark_30_concepts/README.md) |
 | Spark Query Plans           | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/KnUXztKueMU) | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/2_reading_query_plans.ipynb) |
 | Spark DAGs           | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/O_45zAz1OGk) | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/3_reading_query_DAGs.ipynb) |
 | Spark Memory Management           | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/sXL1qgrPysg) |  |
@@ -20,6 +20,22 @@ This repository is the ultimate guide for mastering advanced Spark Performance T
 | Salting                 | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/rZGsc5y8AQk) | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/1_data_skew/4_salting.ipynb) |
 | AQE & Broadcast Joins                 | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/bRjVa7MgsBM) | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/1_data_skew/3_solving_data_skew_aqe_broadcast.ipynb) |
 | Dynamic Partition Pruning                 | [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube)](https://youtu.be/s8Z8Gex7VFw) | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/5_1_dynamic_partition_pruning.ipynb) |
+| Broadcast Hash Join | | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/7_0_broadcast_hash_join.ipynb) |
+| Shuffle Hash Join | | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/7_1_shuffle_hash_join.ipynb) |
+| Broadcast Nested Loop Join | | [![Python](https://img.shields.io/badge/Code-Python-blue?style=flat-square&logo=python&logoColor=white)](/spark/7_2_broadcast_nested_loop_join.ipynb) |
+
+
+## Local Setup
+
+1. Create and activate a Python virtual environment (with a compatible Java JDK installed for PySpark):
+   ```bash
+   python -m venv myvenv
+   ```
+2. Install dependencies from `requirements.txt`:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Open any notebook under `/spark/` in JupyterLab or VS Code and select the virtual environment kernel.
 
 
 ## Contact
